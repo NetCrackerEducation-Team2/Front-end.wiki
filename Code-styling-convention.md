@@ -2,14 +2,20 @@
 
 ***
 
-We use [Camel Case (camelCase) convention](https://techterms.com/definition/camelcase) in our frontend application.
+We use [Camel Case (camelCase) convention](https://techterms.com/definition/camelcase) for naming variables and methods in our frontend application.
 Camel case combines words by capitalizing all words following the first word and removing the space, as follows:
 
-## For instance:
+### For instance:
 
-##### `Raw: get all books`
-##### `Camel Case: getAllBooks`
+`Camel Case: getAllBooks`
 
+***
+# Pascal Case convention
+We use [PascalCase convention](https://techterms.com/definition/pascalcase) for naming classes in our frontend application.
+
+### For instance:
+
+`Pascal Case: class AnnouncementItemComponent`
 ***
 
 You can read more about different types of code styling conventions over here: 
