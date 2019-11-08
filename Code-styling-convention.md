@@ -3,7 +3,6 @@
 ***
 
 We use [Camel Case (camelCase) convention](https://techterms.com/definition/camelcase) for naming variables and methods in our frontend application.
-Camel case combines words by capitalizing all words following the first word and removing the space, as follows:
 
 ### For instance:
 
